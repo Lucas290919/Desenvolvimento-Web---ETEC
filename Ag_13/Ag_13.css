@@ -1,0 +1,18 @@
+body {background-color: #274360;}
+h1, h2 {color:goldenrod; text-align: cente  r;}
+
+.casamento {width: 100%; display: flex; flex-direction: row;}
+.precasamento, .DiaDaNoiva, .Cerimônia, .Festa, .LuaDeMel {font-size: 1.5em; text-align: center; align-items: center; margin: 0.5%;}
+.precasamento {flex-grow: 1;}
+.DiaDaNoiva {flex-grow: 1;}
+.Festa {flex-grow: 1;}
+.LuaDeMel{flex-grow: 1;}
+.Cerimônia {flex-grow: 1;}
+a:link {color: goldenrod;}
+
+a:visited {color: goldenrod;}
+
+a:hover {color: goldenrod;}
+p{color: white;}
+
+img{width:100%; margin: 1.5%;}
